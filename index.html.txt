@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>BENA TECH</title>
+
     <style>
         body {
             background: #111;
@@ -29,13 +30,14 @@
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <h1>Welcome to BENA TECH!</h1>
 
     <h2 id="clock"></h2>
 
-    <button onclick="alert('Hello! Welcome to my website!')">
+    <button onclick="alert('Hello! Welcome to BENA TECH!')">
         Click Me
     </button>
 
@@ -48,7 +50,9 @@
     </button>
 
     <h2>Say Hello</h2>
+
     <input id="username" placeholder="Enter your name">
+
     <button onclick="sayHello()">Say Hello</button>
 
     <p id="message"></p>
@@ -56,6 +60,7 @@
     <script>
         function sayHello() {
             let name = document.getElementById("username").value;
+
             document.getElementById("message").innerHTML =
                 "Hello, " + name + "!";
         }
